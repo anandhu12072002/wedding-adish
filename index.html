@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1a1c1b" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Adish & Haritha — Wedding</title>
+    <meta
+      name="description"
+      content="Join us as we celebrate the wedding of Adish & Haritha."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Syncopate:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <header class="nav">
+      <a class="nav-mark" href="#top">A &amp; H</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#story">Story</a>
+        <a href="#moments">Moments</a>
+        <a href="#day">The Day</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Scroll 1: Hero parallax -->
+      <section class="hero" aria-label="Wedding invitation" data-scroll-scene>
+        <div class="hero-media" data-parallax="0.35">
+          <img
+            src="couple.jpg"
+            alt="Adish and Haritha"
+            class="hero-image"
+            onerror="this.style.display='none'; this.parentElement.classList.add('hero-media--fallback')"
+          />
+          <div class="hero-wash" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content" data-parallax="0.12">
+          <p class="hero-kicker reveal">Together with their families</p>
+          <h1 class="hero-names reveal">
+            <span>Adish</span>
+            <span class="hero-amp" aria-hidden="true">&amp;</span>
+            <span>Haritha</span>
+          </h1>
+          <p class="hero-lede reveal">
+            request the pleasure of your company as they begin forever.
+          </p>
+        </div>
+
+        <p class="hero-date reveal" aria-label="Wedding date">
+          <span>12 Sept. 2026</span>
+        </p>
+
+        <div class="scroll-hint" aria-hidden="true">
+          <span>Scroll</span>
+          <i></i>
+        </div>
+      </section>
+
+      <!-- Scroll 2: Sticky chapter storytelling -->
+      <!-- Our story -->
+      <section id="story" class="section story" data-scroll-scene>
+        <div class="story-inner reveal">
+          <p class="eyebrow">Our story</p>
+          <h2 class="story-title">
+            Two hearts, one quiet certainty.
+          </h2>
+          <p class="story-copy">
+            What began as a gentle conversation grew into a love that feels
+            like home — patient, joyful, and sure. Now, with the blessings
+            of family and faith at Guruvayoor, Adish &amp; Haritha begin
+            forever together.
+          </p>
+        </div>
+      </section>
+
+      <!-- Moments -->
+      <section id="moments" class="h-scroll" data-scroll-scene>
+        <div class="h-scroll-sticky">
+          <div class="h-scroll-header">
+            <p class="eyebrow">Moments</p>
+            <p class="moments-hint">Scroll to explore</p>
+          </div>
+          <div class="h-scroll-track" data-h-track>
+            <article class="h-card">
+              <div class="h-card-media h-card-media--a">
+                <img src="moment-01.jpg" alt="Adish and Haritha" />
+              </div>
+            </article>
+            <article class="h-card">
+              <div class="h-card-media h-card-media--b">
+                <img src="moment-02.jpg" alt="Adish and Haritha" />
+              </div>
+            </article>
+            <article class="h-card">
+              <div class="h-card-media h-card-media--c">
+                <img src="moment-03.jpg" alt="Adish and Haritha" />
+              </div>
+            </article>
+            <article class="h-card">
+              <div class="h-card-media h-card-media--d">
+                <img src="moment-04.jpg" alt="Adish and Haritha" />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scroll 4: Animated Guruvayoor temple -->
+      <section class="temple-pin" data-scroll-scene aria-label="Guruvayoor Temple">
+        <div class="temple-pin-sticky">
+          <figure class="temple-frame">
+            <div class="temple-media" data-temple-media>
+              <img
+                src="guruvayoor.png"
+                alt="Guruvayoor Sree Krishna Temple — vector art"
+                data-zoom-image
+              />
+            </div>
+            <div class="temple-wash" aria-hidden="true"></div>
+            <div class="temple-rays" aria-hidden="true"></div>
+            <div class="temple-glow" aria-hidden="true"></div>
+            <div class="temple-particles" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <figcaption class="temple-caption">
+              <div>
+                <p class="temple-place">Guruvayoor Temple</p>
+                <p class="temple-names">Adish &amp; Haritha</p>
+              </div>
+              <span>12 Sept. 2026</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Scroll 5: Day details with staggered pin -->
+      <section id="day" class="section day" data-scroll-scene>
+        <div class="section-inner day-grid">
+          <div class="day-intro">
+            <p class="eyebrow reveal">The day</p>
+            <h2 class="section-title reveal">Where and when we gather.</h2>
+          </div>
+
+          <dl class="details">
+            <div class="detail reveal" style="--d: 0">
+              <dt>Wedding</dt>
+              <dd>
+                Saturday, 12 Sept. 2026<br />
+                1202 Chigam 27 Muhoortham<br />
+                10:15 am – 11:00 am
+              </dd>
+            </div>
+            <div class="detail reveal" style="--d: 1">
+              <dt>Venue</dt>
+              <dd>
+                Guruvayoor Sree Krishna Temple<br />
+                Thrissur, Kerala
+              </dd>
+            </div>
+            <div class="detail reveal" style="--d: 2">
+              <dt>Reception</dt>
+              <dd>
+                Monday, 14 Sept. 2026<br />
+                3:00 pm – 9:00 pm
+              </dd>
+            </div>
+            <div class="detail reveal" style="--d: 3">
+              <dt>Location</dt>
+              <dd>
+                Surabhi Auditorium<br />
+                Perambra
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Scroll 6: Soft scrolling phrases -->
+      <section class="marquee-pin" data-scroll-scene aria-hidden="true">
+        <div class="marquee-pin-sticky">
+          <div class="marquee-rail" data-marquee>
+            <p class="marquee-line">
+              Forever begins here · With love · Always yours ·&nbsp;
+            </p>
+            <p class="marquee-line" aria-hidden="true">
+              Forever begins here · With love · Always yours ·&nbsp;
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-names">Adish &amp; Haritha</p>
+      <p class="footer-meta">12 Sept. 2026 · Guruvayoor</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
